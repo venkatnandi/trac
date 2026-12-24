@@ -1,0 +1,45 @@
+// State reference data (population/area).
+
+export const stateInfo = {
+  'andhra-pradesh': { name: 'Andhra Pradesh', population: 49386799, area: 162968 },
+  'arunachal-pradesh': { name: 'Arunachal Pradesh', population: 1382611, area: 83743 },
+  'assam': { name: 'Assam', population: 31169272, area: 78438 },
+  'bihar': { name: 'Bihar', population: 103804637, area: 94163 },
+  'chhattisgarh': { name: 'Chhattisgarh', population: 25540196, area: 135192 },
+  'goa': { name: 'Goa', population: 1457723, area: 3702 },
+  'gujarat': { name: 'Gujarat', population: 60383628, area: 196244 },
+  'haryana': { name: 'Haryana', population: 25353081, area: 44212 },
+  'himachal-pradesh': { name: 'Himachal Pradesh', population: 6856509, area: 55673 },
+  'jharkhand': { name: 'Jharkhand', population: 32966238, area: 79716 },
+  'karnataka': { name: 'Karnataka', population: 61130704, area: 191791 },
+  'kerala': { name: 'Kerala', population: 33387677, area: 38852 },
+  'madhya-pradesh': { name: 'Madhya Pradesh', population: 72597565, area: 308245 },
+  'maharashtra': { name: 'Maharashtra', population: 112372972, area: 307713 },
+  'manipur': { name: 'Manipur', population: 2855794, area: 22327 },
+  'meghalaya': { name: 'Meghalaya', population: 2964007, area: 22429 },
+  'mizoram': { name: 'Mizoram', population: 1091014, area: 21081 },
+  'nagaland': { name: 'Nagaland', population: 1980602, area: 16579 },
+  'odisha': { name: 'Odisha', population: 42000000, area: 155707 },
+  'punjab': { name: 'Punjab', population: 27704236, area: 50362 },
+  'rajasthan': { name: 'Rajasthan', population: 68621012, area: 342239 },
+  'sikkim': { name: 'Sikkim', population: 607688, area: 7096 },
+  'tamil-nadu': { name: 'Tamil Nadu', population: 72138958, area: 130060 },
+  'telangana': { name: 'Telangana', population: 35000000, area: 112077 },
+  'tripura': { name: 'Tripura', population: 3671032, area: 10486 },
+  'uttar-pradesh': { name: 'Uttar Pradesh', population: 199812341, area: 240928 },
+  'uttarakhand': { name: 'Uttarakhand', population: 10116752, area: 53483 },
+  'west-bengal': { name: 'West Bengal', population: 91347736, area: 88752 },
+  'delhi': { name: 'Delhi', population: 16753235, area: 1484 },
+  'chandigarh': { name: 'Chandigarh', population: 1054686, area: 114 },
+  'andaman-nicobar': { name: 'Andaman & Nicobar', population: 379944, area: 8249 },
+  'jammu-kashmir': { name: 'Jammu & Kashmir', population: 12548926, area: 222236 },
+  'puducherry': { name: 'Puducherry', population: 1244464, area: 479 },
+  'ladakh': { name: 'Ladakh', population: 274289, area: 59146 },
+  'lakshadweep': { name: 'Lakshadweep', population: 64429, area: 32 },
+  'dadra-nagar-haveli-daman-diu': { name: 'Dadra & Nagar Haveli and Daman & Diu', population: 585764, area: 603 },
+  // Separate entries for pre-2020 merged UTs (for older data compatibility)
+  'dadra-nagar-haveli': { name: 'Dadra & Nagar Haveli', population: 343709, area: 491 },
+  'daman-diu': { name: 'Daman & Diu', population: 242055, area: 112 }
+};
+
+export const getStateInfo = (stateCode) => stateInfo[stateCode];

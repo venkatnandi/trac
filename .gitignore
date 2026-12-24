@@ -1,0 +1,81 @@
+# ==========================================
+# TRAC India Data Visualization App
+# ==========================================
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Production Build
+/build
+/dist
+
+# Testing
+/coverage
+
+# Local Environment & Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Caches
+.npm
+.eslintcache
+.cache
+.parcel-cache
+*.tsbuildinfo
+
+# Raw Data & Temporary Files
+archive/
+tmp/
+temp/
+*.xlsx
+*.xls
+
+# Old TRAC Reference Codebase (used for migration, not needed in production)
+tracindia11725/
+
+# Development-only files (cleaned for production)
+.agents/
+scripts/
+*.pdf
+
+# IDE & OS Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*.swo
+
+# Deployment
+.vercel
+.render
+
+# Optional files
+.node_repl_history
+*.tgz
+.yarn-integrity
